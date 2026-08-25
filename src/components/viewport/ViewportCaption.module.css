@@ -1,0 +1,111 @@
+.caption {
+  position: absolute;
+  right: 12px;
+  bottom: 10px;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: min(440px, 54vw);
+  max-height: min(52vh, 360px);
+  padding: 8px 10px;
+  border: 1px solid var(--overlay-border);
+  border-radius: var(--radius);
+  background: var(--overlay-bg);
+  color: var(--text-caption);
+  font-size: 10px;
+  line-height: 1.45;
+  pointer-events: none;
+  text-align: right;
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.head {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.preset {
+  font-size: 11px;
+  font-weight: 650;
+  color: var(--text-heading);
+}
+
+.mode {
+  padding: 1px 6px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--text-muted);
+  font-size: 9px;
+  font-weight: 650;
+}
+
+.domain {
+  flex-shrink: 0;
+  font-family: var(--mono);
+  color: var(--text-caption);
+}
+
+.traces {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-height: 0;
+  overflow: auto;
+}
+
+.traceItem {
+  --trace-color: var(--axis-z);
+  display: grid;
+  grid-template-columns: 3px 1fr;
+  border: 1px solid var(--overlay-border);
+  border-radius: var(--radius);
+  background: var(--overlay-item-bg);
+  overflow: hidden;
+}
+
+.traceStripe {
+  background: var(--trace-color);
+  box-shadow: 0 0 8px color-mix(in srgb, var(--trace-color) 45%, transparent);
+}
+
+.traceBody {
+  min-width: 0;
+  padding: 5px 8px 5px 7px;
+}
+
+.traceName {
+  display: block;
+  color: var(--text-muted);
+  font-size: 9px;
+  font-weight: 650;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.formulas {
+  display: grid;
+  gap: 1px;
+  margin-top: 3px;
+}
+
+.formula {
+  display: block;
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--text-code);
+  word-break: break-word;
+}
+
+.formulaAxis {
+  color: color-mix(in srgb, var(--trace-color) 35%, var(--formula-mix));
+  font-weight: 650;
+}

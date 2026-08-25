@@ -1,0 +1,257 @@
+.root {
+  flex: 0 0 auto;
+  padding: 6px 12px 7px;
+  border-top: 1px solid var(--border);
+  background: var(--bg-panel);
+}
+
+.toolbar {
+  display: grid;
+  grid-template-columns: auto 56px minmax(0, 1fr) 56px auto;
+  gap: 8px;
+  align-items: center;
+}
+
+.paramChip {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+  padding-right: 2px;
+}
+
+.paramLabel {
+  color: var(--text-muted);
+  font-size: 9px;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.paramName {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text-code);
+}
+
+.bound {
+  width: 100%;
+  height: 24px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0 4px;
+  font-family: var(--mono);
+  font-size: 10px;
+  text-align: center;
+}
+
+.bound:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.bound:disabled {
+  opacity: 0.55;
+}
+
+.trackWrap {
+  min-width: 0;
+  padding-top: 10px;
+}
+
+.track {
+  position: relative;
+  height: 24px;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+}
+
+.rail {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+}
+
+.selection {
+  position: absolute;
+  top: 0;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--selection-bg);
+  border: 1px solid var(--accent);
+  pointer-events: none;
+}
+
+.tick {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.tickMark {
+  display: block;
+  width: 1px;
+  height: 6px;
+  margin: 0 auto;
+  background: var(--border-strong);
+}
+
+.tickLabel {
+  display: block;
+  margin-top: 1px;
+  color: var(--text-muted);
+  font-size: 8px;
+  font-family: var(--mono);
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.handle {
+  position: absolute;
+  top: -4px;
+  width: 10px;
+  height: 12px;
+  margin-left: -5px;
+  padding: 0;
+  border: 1px solid var(--handle-border);
+  border-radius: 2px;
+  background: var(--accent);
+  box-shadow: var(--shadow-sm);
+  cursor: ew-resize;
+  touch-action: none;
+}
+
+.handle:hover {
+  background: var(--accent-hover);
+}
+
+.handleMin,
+.handleMax {
+  z-index: 2;
+}
+
+.trackLocked {
+  cursor: default;
+  opacity: 0.72;
+  pointer-events: none;
+}
+
+.handle:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.playGroup {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.durationWrap {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.durationWrap:focus-within {
+  border-color: var(--accent);
+}
+
+.duration {
+  width: 34px;
+  height: 100%;
+  background: transparent;
+  border: 0;
+  padding: 0 2px 0 4px;
+  font-family: var(--mono);
+  font-size: 10px;
+  text-align: right;
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.duration::-webkit-outer-spin-button,
+.duration::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.duration:disabled {
+  opacity: 0.55;
+}
+
+.durationUnit {
+  padding-right: 5px;
+  color: var(--text-muted);
+  font-size: 9px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.playBtn,
+.stopBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border-radius: var(--radius);
+  font-size: 9px;
+  line-height: 1;
+}
+
+.playBtn {
+  border: 1px solid var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-on);
+}
+
+.playBtn:hover:not(:disabled) {
+  border-color: var(--accent-hover);
+  background: var(--accent-soft-hover);
+  color: var(--text-inverse);
+}
+
+.playBtn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.stopBtn {
+  border: 1px solid var(--danger);
+  background: var(--danger-soft);
+  color: var(--danger-on);
+}
+
+.stopBtn:hover {
+  border-color: var(--danger-hover);
+  background: var(--danger-soft-hover);
+  color: var(--text-inverse);
+}
+
+@media (max-width: 720px) {
+  .toolbar {
+    grid-template-columns: auto 48px minmax(0, 1fr) 48px auto;
+    gap: 6px;
+  }
+
+  .paramChip {
+    display: none;
+  }
+}

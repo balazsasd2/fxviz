@@ -1,0 +1,25 @@
+.tip {
+  padding: 5px 8px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-strong);
+  background: var(--overlay-bg);
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.35;
+  white-space: nowrap;
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-22px);
+  user-select: none;
+  display: grid;
+  gap: 2px;
+  text-align: left;
+}
+
+.pinned {
+  outline: 1px solid var(--overlay-border);
+}
+
+.row {
+  margin: 0;
+}

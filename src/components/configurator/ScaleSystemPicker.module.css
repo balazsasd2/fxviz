@@ -1,0 +1,29 @@
+.group {
+  display: flex;
+  gap: 6px;
+}
+
+.btn {
+  flex: 1;
+  min-width: 0;
+  height: 32px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-input);
+  color: var(--text-muted);
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.btn:hover {
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+
+.on {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--text-inverse);
+}

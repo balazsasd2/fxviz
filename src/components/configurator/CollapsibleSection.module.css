@@ -1,0 +1,46 @@
+.section {
+  display: grid;
+  gap: 8px;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  text-align: left;
+}
+
+.head:hover .title {
+  color: var(--text);
+}
+
+.title {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 650;
+}
+
+.chevron {
+  display: inline-block;
+  font-size: 14px;
+  line-height: 1;
+  transform: rotate(90deg);
+  transition: transform 0.15s ease;
+  color: var(--text-muted);
+}
+
+.open {
+  transform: rotate(-90deg);
+}
+
+.body {
+  display: grid;
+  gap: 8px;
+}

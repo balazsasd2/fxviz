@@ -1,0 +1,108 @@
+.panel {
+  display: grid;
+  gap: 16px;
+  padding: 12px;
+}
+
+.section {
+  display: grid;
+  gap: 8px;
+}
+
+.section h2 {
+  margin: 0;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.sectionHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sectionHead button {
+  background: transparent;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  padding: 4px 8px;
+  color: var(--text);
+}
+
+.sectionHead button:hover {
+  border-color: var(--accent);
+}
+
+.addGroup {
+  display: flex;
+  gap: 6px;
+}
+
+.field {
+  display: grid;
+  gap: 4px;
+  color: var(--text-muted);
+  font-size: 11px;
+}
+
+.field input {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 6px 8px;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.iconToggles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.iconToggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-input);
+  color: var(--text-muted);
+  font-size: 11px;
+}
+
+.iconToggle:hover {
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+
+.iconToggleOn {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-on);
+}
+
+.axisIcon,
+.gridIcon {
+  font-size: 14px;
+  line-height: 1;
+  opacity: 0.9;
+}
+
+.traces {
+  display: grid;
+  gap: 10px;
+}
